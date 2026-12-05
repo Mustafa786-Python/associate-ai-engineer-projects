@@ -1,4 +1,5 @@
 #Dynamic category assignment enables a model to classify text into predefined categories, even without prior training for those categories.
+from transformers import pipeline
 
 text = "AI-powered robots assist in complex brain surgeries with precision."
 
